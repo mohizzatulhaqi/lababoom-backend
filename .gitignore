@@ -1,2 +1,67 @@
+# Virtual environments
 venv/
+.env/
+.env.bak/
+.env.local
+*.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Django stuff (if you ever use it)
+*.log
+local_settings.py
+db.sqlite3
+
+# FastAPI / Uvicorn logs
+*.db
+*.sqlite
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VSCode / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# macOS system files
+.DS_Store
+
+# Git
+.gitignore
+
+# Other temporary files
+*.tmp
+*.temp
+.cache/
 venv/
